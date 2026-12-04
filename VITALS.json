@@ -7,26 +7,26 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-03T02:31:24Z",
-  "date": "2026-12-03",
+  "collected_at": "2026-12-04T04:27:39Z",
+  "date": "2026-12-04",
   "derived": {
-    "clones_last_30d": 184,
-    "clones_last_7d": 39,
-    "downloads_gained_30d": 0,
-    "downloads_total": 11,
+    "clones_last_30d": 181,
+    "clones_last_7d": 38,
+    "downloads_gained_30d": 1,
+    "downloads_total": 12,
     "funnel_30d": {
-      "downloads_gained": 0,
+      "downloads_gained": 1,
       "stars_gained": 0,
-      "unique_cloners": 119,
+      "unique_cloners": 117,
       "unique_visitors": 10
     },
-    "history_days": 161,
+    "history_days": 163,
     "per_30d": {
-      "clones": 154.3,
-      "downloads_gained": 0.2,
+      "clones": 153.3,
+      "downloads_gained": 0.4,
       "stars_gained": 0.0,
-      "unique_cloners": 105.0,
-      "unique_visitors": 5.6,
+      "unique_cloners": 104.4,
+      "unique_visitors": 5.5,
       "views": 5.7
     },
     "repo_created_at": "2025-07-31T15:51:33Z",
@@ -41,35 +41,35 @@
     "stars_now": 0,
     "totals": {
       "clones": 833,
-      "downloads_gained": 1,
+      "downloads_gained": 2,
       "stars_gained": 0,
       "unique_cloners": 567,
       "unique_visitors": 30,
       "views": 31
     },
-    "tracking_days": 162,
+    "tracking_days": 163,
     "tracking_since": "2026-06-25",
     "views_last_30d": 10,
     "views_last_7d": 1,
     "views_prev_7d": 0,
     "windows": {
       "30d": {
-        "clones": 184,
-        "downloads_gained": 0,
+        "clones": 181,
+        "downloads_gained": 1,
         "stars_gained": 0,
         "unique_visitors": 10,
         "views": 10
       },
       "365d": {
         "clones": 833,
-        "downloads_gained": 1,
+        "downloads_gained": 2,
         "stars_gained": 0,
         "unique_visitors": 30,
         "views": 31
       },
       "90d": {
-        "clones": 579,
-        "downloads_gained": 0,
+        "clones": 577,
+        "downloads_gained": 1,
         "stars_gained": 0,
         "unique_visitors": 27,
         "views": 27
@@ -83,7 +83,7 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 0,
-    "pushed_at": "2026-12-01T21:21:43Z",
+    "pushed_at": "2026-12-03T02:31:28Z",
     "size_kb": 44025
   },
   "popularity": {
@@ -104,7 +104,7 @@
           "name": "PaperPDFRenamer-macOS.app.zip"
         },
         {
-          "downloads": 1,
+          "downloads": 2,
           "name": "PaperPDFRenamer.exe"
         }
       ],
@@ -166,10 +166,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-11-18": {
-        "count": 13,
-        "uniques": 8
-      },
       "2026-11-19": {
         "count": 2,
         "uniques": 2
@@ -221,21 +217,21 @@
       "2026-12-01": {
         "count": 11,
         "uniques": 7
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "paths": [
       {
-        "count": 2,
+        "count": 1,
         "path": "/biterik/pdf-paper-renaming",
-        "uniques": 2
+        "uniques": 1
       }
     ],
     "referrers": [],
     "views": {
-      "2026-11-18": {
-        "count": 1,
-        "uniques": 1
-      },
       "2026-11-19": {
         "count": 0,
         "uniques": 0
@@ -285,6 +281,10 @@
         "uniques": 0
       },
       "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
         "count": 0,
         "uniques": 0
       }
