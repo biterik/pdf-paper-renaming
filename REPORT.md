@@ -1,12 +1,12 @@
 # biterik/pdf-paper-renaming — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fpdf-paper-renaming%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fpdf-paper-renaming%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-12-09T16:55:06Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2026-12-10T18:26:17Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2025-07-31 |
-| Tracked by repo-vitals since | 2026-06-25 (168 days)³ |
+| Tracked by repo-vitals since | 2026-06-25 (169 days)³ |
 
 
 ## Summary
@@ -15,7 +15,7 @@ _Updated 2026-12-09T16:55:06Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 |---|---:|---:|---:|
 | Views | 8 | 28 | 33 |
 | Unique visitors¹ | 7 | 27 | 31 |
-| Clones | 184 | 593 | 881 |
+| Clones | 180 | 590 | 881 |
 | Stars gained | 0 | 0 | 0 |
 | Release downloads gained | 3 | 3 | 4 |
 
@@ -23,14 +23,14 @@ _Updated 2026-12-09T16:55:06Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-06-25 (168 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-06-25 (169 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
 | Views | 33 | 5.9 |
 | Unique visitors¹ | 31 | 5.5 |
-| Clones | 881 | 157.3 |
-| Unique cloners¹ | 598 | 106.8 |
+| Clones | 881 | 156.4 |
+| Unique cloners¹ | 598 | 106.2 |
 | Stars gained | 0 | 0.0 |
 | Release downloads gained | 4 | 0.7 |
 
@@ -39,14 +39,14 @@ Averages are the total divided by days tracked, times 30 — not a projection.
 ## Trends — last 30 days
 
 ```
-views  ▁▁▁▁█▁▁▁▃▁▁▁▁▁▁▁▁▁▁▃▁▁▁▅▁▁▁▁▁·  (8 total)
-clones ▂▁▄▄▃▁▄▁▅▂▅▂▅▁▂▃▂▁▁▁█▄▁▂▅▅▂▅▂·  (184 total)
+views  ▁▁▁█▁▁▁▃▁▁▁▁▁▁▁▁▁▁▃▁▁▁▅▁▁▁▁▁··  (8 total)
+clones ▁▄▄▃▁▄▁▅▂▅▂▅▁▂▃▂▁▁▁█▄▁▂▅▅▂▅▂··  (180 total)
 ```
 
 ('·' = day without data)
 
 Stars: **0** (+0 in 30 d, +0 in 7 d)
-**Conversion funnel (30 d):** 7 unique visitors → 120 unique cloners → 0 stars gained → 3 downloads gained
+**Conversion funnel (30 d):** 7 unique visitors → 117 unique cloners → 0 stars gained → 3 downloads gained
 
 ## Where visitors come from (14-day window)
 
@@ -92,7 +92,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-pdf-paper-renaming-2026-12-09.md](reports/biterik-pdf-paper-renaming-2026-12-09.md)
+[reports/biterik-pdf-paper-renaming-2026-12-10.md](reports/biterik-pdf-paper-renaming-2026-12-10.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
